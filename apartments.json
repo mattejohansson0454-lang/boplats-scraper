@@ -1,5 +1,17 @@
 [
   {
+    "address": "Ljungsåkravägen 6 D",
+    "area": "Vederslöv",
+    "rooms": "2 rum och kök",
+    "sqm": "Kvm",
+    "rent": "Ljungsåkravägen 6 D",
+    "availableDate": "2027-02-01",
+    "description": "Ljungsåkravägen 6 D | Vederslöv | 2 rum och kök | Storlek | 66.4 | Kvm | 6672 | Kr/mån | 2027-02-01 | Ledig fr.o.m. | Här bor man i trivsamma marklägenheter i nära anslutning till Kinnevaldsgårdens vårdboende och service.",
+    "rawText": "Ljungsåkravägen 6 D\nVederslöv\n2 rum och kök\nStorlek\n66.4\nKvm\n6672\nKr/mån\n2027-02-01\nLedig fr.o.m.\n\nHär bor man i trivsamma marklägenheter i nära anslutning till Kinnevaldsgårdens vårdboende och service.",
+    "imageUrl": "https://vidingehem-fastighet.momentum.se/Prod/Vidingehem/PmApi/v2/market/objects/DWgKTVjM7H9RY6DDMtXYmfcb/thumbnail?width=660&height=440&version=f-565864",
+    "boplatsUrl": "https://minasidor.vidingehem.se/market/residential"
+  },
+  {
     "address": "Sigfridsvägen 21",
     "area": "Öster, Växjö",
     "rooms": "1 rum och kök",
@@ -297,7 +309,7 @@
     "description": "Hjalmar Petris väg 14 B | Araby, Växjö | 2 rum och kök | Storlek | 63.8 | Kvm | 7984 | Kr/mån | 2027-03-01 | Ledig fr.o.m. | Här bor du i ett barnvänligt område med stora grönytor och flera lekplatser. Du bor nära livsmedelsbutik och mötesplats Tallgården där det finns ett bibliotek och en kaféteria. | Du kan enkelt ta dig dit du vill då bussar passerar området flera gånger i timmen. Det finns stora grönytor i området samt flera lekplatser och närhet till skolor. Området ligger nära Araby fritidsområde vid Helgasjön samt Araby golfbana. | Området består av fastigheter som byggdes 1966–68 och totalrenoverades 2015-2018. Här kan du bo i 1-4 rum och kök i ett- till trevåningshus.",
     "rawText": "Hjalmar Petris väg 14 B\nAraby, Växjö\n2 rum och kök\nStorlek\n63.8\nKvm\n7984\nKr/mån\n2027-03-01\nLedig fr.o.m.\n\nHär bor du i ett barnvänligt område med stora grönytor och flera lekplatser. Du bor nära livsmedelsbutik och mötesplats Tallgården där det finns ett bibliotek och en kaféteria.\n\nDu kan enkelt ta dig dit du vill då bussar passerar området flera gånger i timmen. Det finns stora grönytor i området samt flera lekplatser och närhet till skolor. Området ligger nära Araby fritidsområde vid Helgasjön samt Araby golfbana.\n\nOmrådet består av fastigheter som byggdes 1966–68 och totalrenoverades 2015-2018. Här kan du bo i 1-4 rum och kök i ett- till trevåningshus.",
     "imageUrl": "https://vidingehem-fastighet.momentum.se/Prod/Vidingehem/PmApi/v2/market/objects/7XhCcCBDh8yBKGPVDBm7V7vW/thumbnail?width=660&height=440&version=f-970802",
-    "boplatsUrl": "https://minasidor.vidingehem.se/market/residential"
+    "boplatsUrl": "https://minasidor.vidingehem.se/market/residential?pageSize=25&page=2"
   },
   {
     "address": "Löpanäsvägen 10",
@@ -609,7 +621,7 @@
     "description": "Tärnvägen 6 C | Lammhult | 3 rum och kök | Storlek | 77 | Kvm | 7280 | Kr/mån | 2027-02-01 | Ledig fr.o.m. | Här bor man naturnära alldeles intill sjön – i samhället men ändå med känsla av landet med den småländska naturen runt knuten.",
     "rawText": "Tärnvägen 6 C\nLammhult\n3 rum och kök\nStorlek\n77\nKvm\n7280\nKr/mån\n2027-02-01\nLedig fr.o.m.\n\nHär bor man naturnära alldeles intill sjön – i samhället men ändå med känsla av landet med den småländska naturen runt knuten.",
     "imageUrl": "https://vidingehem-fastighet.momentum.se/Prod/Vidingehem/PmApi/v2/market/objects/QmTJTmgjrp8BddqqxKxrwXgc/thumbnail?width=660&height=440&version=f-792670",
-    "boplatsUrl": "https://minasidor.vidingehem.se/market/residential?pageSize=25&page=2"
+    "boplatsUrl": "https://minasidor.vidingehem.se/market/residential?pageSize=25&page=3"
   },
   {
     "address": "Hjalmar Petris väg 2",
@@ -909,7 +921,7 @@
     "description": "Ringsbergsvägen 1 C | Centrum, Växjö | 1 rum och kök | Storlek | 39.5 | Kvm | 4872 | Kr/mån | 2027-04-01 | Ledig fr.o.m. | Här bor du i ett trivsamt och omtyckt område inbäddat i lummig grönska med charmiga nivåskillnader. Trots det centrala läget är det ett lugnt bostadsområde. Fastigheterna är byggda i tre våningar från 1950-talet som renoverades 1989. | Alldeles nedanför området ligger Spetsamossen med minigolf, skatepark och pizzeria. Inom gångavstånd har du Växjö centrums utbud av butiker, restauranger, kultur- och nöjesliv.",
     "rawText": "Ringsbergsvägen 1 C\nCentrum, Växjö\n1 rum och kök\nStorlek\n39.5\nKvm\n4872\nKr/mån\n2027-04-01\nLedig fr.o.m.\n\nHär bor du i ett trivsamt och omtyckt område inbäddat i lummig grönska med charmiga nivåskillnader. Trots det centrala läget är det ett lugnt bostadsområde. Fastigheterna är byggda i tre våningar från 1950-talet som renoverades 1989.\n\nAlldeles nedanför området ligger Spetsamossen med minigolf, skatepark och pizzeria. Inom gångavstånd har du Växjö centrums utbud av butiker, restauranger, kultur- och nöjesliv.",
     "imageUrl": "https://vidingehem-fastighet.momentum.se/Prod/Vidingehem/PmApi/v2/market/objects/R6B8cvwRXm4KRTM4WGtqGMJy/thumbnail?width=660&height=440&version=f-564963",
-    "boplatsUrl": "https://minasidor.vidingehem.se/market/residential?pageSize=25&page=3"
+    "boplatsUrl": "https://minasidor.vidingehem.se/market/residential?pageSize=25&page=4"
   },
   {
     "address": "Movägen 54",
@@ -1221,7 +1233,7 @@
     "description": "Nydalavägen 24 C | Araby, Växjö | 3 rum och kök | Storlek | 79.2 | Kvm | 9451 | Kr/mån | 2027-02-01 | Ledig fr.o.m. | Här bor du i ett barnvänligt område med stora grönytor och flera lekplatser. Du bor nära livsmedelsbutik och mötesplats Tallgården där det finns ett bibliotek och en kaféteria. | Du kan enkelt ta dig dit du vill då bussar passerar området flera gånger i timmen. Det finns stora grönytor i området samt flera lekplatser och närhet till skolor. Området ligger nära Araby fritidsområde vid Helgasjön samt Araby golfbana. | Området består av fastigheter som byggdes 1966–68 och totalrenoverades 2015-2018. Här kan du bo i 1-4 rum och kök i ett- till trevåningshus.",
     "rawText": "Nydalavägen 24 C\nAraby, Växjö\n3 rum och kök\nStorlek\n79.2\nKvm\n9451\nKr/mån\n2027-02-01\nLedig fr.o.m.\n\nHär bor du i ett barnvänligt område med stora grönytor och flera lekplatser. Du bor nära livsmedelsbutik och mötesplats Tallgården där det finns ett bibliotek och en kaféteria.\n\nDu kan enkelt ta dig dit du vill då bussar passerar området flera gånger i timmen. Det finns stora grönytor i området samt flera lekplatser och närhet till skolor. Området ligger nära Araby fritidsområde vid Helgasjön samt Araby golfbana.\n\nOmrådet består av fastigheter som byggdes 1966–68 och totalrenoverades 2015-2018. Här kan du bo i 1-4 rum och kök i ett- till trevåningshus.",
     "imageUrl": "https://vidingehem-fastighet.momentum.se/Prod/Vidingehem/PmApi/v2/market/objects/7QGvbX7dCgVjVQ7TcWVVQdmb/thumbnail?width=660&height=440&version=f-566031",
-    "boplatsUrl": "https://minasidor.vidingehem.se/market/residential?pageSize=25&page=4"
+    "boplatsUrl": "https://minasidor.vidingehem.se/market/residential?pageSize=25&page=5"
   },
   {
     "address": "Nydalavägen 10 D",
@@ -1533,7 +1545,7 @@
     "description": "Herrgårdsgatan 9 A | Lammhult | 2 rum och kök | Storlek | 64 | Kvm | 6552 | Kr/mån | 2027-03-01 | Ledig fr.o.m. | Här bor man ett stenkast från den nybyggda F–9-skolan och med närhet till ortens centrum, samtidigt som naturen ligger alldeles runt knuten.",
     "rawText": "Herrgårdsgatan 9 A\nLammhult\n2 rum och kök\nStorlek\n64\nKvm\n6552\nKr/mån\n2027-03-01\nLedig fr.o.m.\n\nHär bor man ett stenkast från den nybyggda F–9-skolan och med närhet till ortens centrum, samtidigt som naturen ligger alldeles runt knuten.",
     "imageUrl": "https://vidingehem-fastighet.momentum.se/Prod/Vidingehem/PmApi/v2/market/objects/HgdWGfBdcBt4gVcRyFKYCKrw/thumbnail?width=660&height=440&version=f-792619",
-    "boplatsUrl": "https://minasidor.vidingehem.se/market/residential?pageSize=25&page=5"
+    "boplatsUrl": "https://minasidor.vidingehem.se/market/residential?pageSize=25&page=6"
   },
   {
     "address": "Södertullsvägen 29 A",
